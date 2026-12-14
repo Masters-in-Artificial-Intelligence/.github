@@ -1,12 +1,12 @@
-# Maestría en Inteligencia Artificial
+# Master's in Artificial Intelligence
 
-Trabajo práctico y notas de estudio de mi maestría.
+Hands-on work and study notes from my master's program.
 
-## Cursos
+## Courses
 
-| Curso | Temas | Estado |
+| Course | Topics | Status |
 |---|---|---|
-| [Principios de ML](https://github.com/Maestria-en-Inteligencia-Artificial/principios-de-ml) | Regresión, clasificación, regularización | ✅ |
-| [Matemáticas para ML](https://github.com/Maestria-en-Inteligencia-Artificial/matematicas-para-ml) | Álgebra lineal, cálculo, probabilidad | ✅ |
+| [Principles of ML](https://github.com/Maestria-en-Inteligencia-Artificial/principios-de-ml) | Regression, classification, regularization | ✅ |
+| [Mathematics for ML](https://github.com/Maestria-en-Inteligencia-Artificial/matematicas-para-ml) | Linear algebra, calculus, probability | ✅ |
 
-**Stack:** Python · pandas · NumPy · scikit-learn · matplotlib · seaborn · Jupyter  
+**Stack:** Python · pandas · NumPy · scikit-learn · matplotlib · seaborn · Jupyter
