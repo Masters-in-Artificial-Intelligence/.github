@@ -6,7 +6,7 @@ Hands-on work and study notes from my master's program.
 
 | Course | Topics | Status |
 |---|---|---|
-| [Principles of ML](https://github.com/Maestria-en-Inteligencia-Artificial/principios-de-ml) | Regression, classification, regularization | ✅ |
-| [Mathematics for ML](https://github.com/Maestria-en-Inteligencia-Artificial/matematicas-para-ml) | Linear algebra, calculus, probability | ✅ |
+| [Principles of ML](https://github.com/Masters-in-Artificial-Intelligence/principles-of-ml) | Regression, classification, regularization | ✅ |
+| [Mathematics for ML](https://github.com/Masters-in-Artificial-Intelligence/mathematics-for-ml) | Linear algebra, calculus, probability | ✅ |
 
 **Stack:** Python · pandas · NumPy · scikit-learn · matplotlib · seaborn · Jupyter
